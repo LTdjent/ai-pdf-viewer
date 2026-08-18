@@ -32,6 +32,13 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
+
+# local persistent data (uploaded PDFs + SQLite db)
+/data
+
+# ZCode agent session data
+/.zcode/
 
 # vercel
 .vercel
