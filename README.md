@@ -33,7 +33,7 @@
 1. 克隆仓库
 
 ```bash
-git clone https://github.com/LTdjent/ai-pdf-viewer
+git clone https://github.com/LTdjent/ai-pdf-viewer.git
 cd ai-pdf-viewer
 ```
 
